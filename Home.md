@@ -10,4 +10,8 @@ Libraries
 * java-json.jar
 * GameServer_v0.27.jar
 
-![alt text](https://github.com/VadimKachevski/OOP_Ex3/blob/master/images/game%20palying.png)
+![alt text](https://github.com/VadimKachevski/OOP_Ex3/blob/master/images/level21%20playing.jpg)
+
+
+## KML file export 
+![alt text](https://github.com/VadimKachevski/OOP_Ex3/blob/master/images/GE.JPG)
