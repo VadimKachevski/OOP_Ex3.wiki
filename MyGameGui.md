@@ -2,6 +2,8 @@
 
   Here all the painting of the Graph, Bots, Fruits & design happens.
 
+ ![alt text](https://github.com/VadimKachevski/OOP_Ex3/blob/master/images/level8.jpg)
+
 ## This class is represented by these elements;
 
 **graph graph** – represents a graphHashtable<Point3D,fruitInterface> fruits – represents a Hashtable of all the fruits.
