@@ -9,6 +9,14 @@ This game is shown visually by a graph which updates itself while the game is ru
 Libraries
 * java-json.jar
 * GameServer_v0.27.jar
+* activation-1.1.1.jar
+* JAK_2.2.1.jar
+* JavaAPIforKml-2.2.1-javadoc.jar
+* jaxb-api.jar
+* jaxb-core.jar
+* jaxb-impl.jar
+* jaxb-jxc.jar
+* jaxb-xjc.jar
 
 ![alt text](https://github.com/VadimKachevski/OOP_Ex3/blob/master/images/level21%20playing.jpg)
 
