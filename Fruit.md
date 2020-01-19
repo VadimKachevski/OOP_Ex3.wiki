@@ -1,4 +1,4 @@
-# fruit 
+# Fruit 
    This class implements the  fruitInterface interface and does not have any addition functions to this interface.
 
 A Fruit is represented by these elements:
