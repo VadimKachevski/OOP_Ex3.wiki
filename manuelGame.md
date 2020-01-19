@@ -1,4 +1,5 @@
-    this class represents the Manuel phase of the Maze of Waze. This class is represented by a single object of MyGameGui.
+    This class represents the Manuel phase of the Maze of Waze.
+   This class is represented by a single object of MyGameGui.
 
 ## The functions of this class are as follows
 
