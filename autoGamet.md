@@ -1,4 +1,7 @@
-# autoGame 
+
+# autoGame
+    package gameClien
+ 
   This class represents the automatic phase of the Maze of Waze.
   This class is represented by a single object of MyGameGui.
 ## Functions of autoGame:
