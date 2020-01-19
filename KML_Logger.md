@@ -25,4 +25,4 @@ public KML_Logger(graph g) – receives a graph.
 
 **public void setBots(String time,String end)** - – by a given start string and the end of the string this method sets the Bots by its time of appearance as it will be shown in the KML file.
 
-**private Hashtable<String, Integer> reader(Feature feat)** – this method allows us to have a record of the best result as it takes the result from the prior KML file and that’s how we keep track of the highest result so far.
+**private Hashtable<String, Integer> reader(Feature feat)** – this method allows us to have a record of the best result as it takes the result from the prior KML file and that’s how we keep track of the highest result so far. It returns a Hashtable updated with highest results for each level
