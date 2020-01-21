@@ -8,9 +8,7 @@ This game is shown visually by a graph which updates itself while the game is ru
 
 In addition of developing this game, another goal of this project is to reach at least the result in the following table;
 
-![alt text](https://github.com/VadimKachevski/OOP_Ex3/blob/master/images/goal.jpg)
-
-![alt text](https://github.com/VadimKachevski/OOP_Ex3/blob/master/images/goal2E%D7%A14.jpg)
+![alt text]()
 
 The main emphasis is of this is table is to reach at least the given result by less or equal moves.
 Through access to a data server, we added to our graphical interface that we developed our results in relation to other project participants.
