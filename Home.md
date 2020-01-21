@@ -26,6 +26,7 @@ Libraries
 * jaxb-impl.jar
 * jaxb-jxc.jar
 * jaxb-xjc.jar
+* mysql-connector-java-5.1.47.jar
 
 ![alt text](https://github.com/VadimKachevski/OOP_Ex3/blob/master/images/level21%20playing.jpg)
 
