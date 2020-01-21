@@ -1,6 +1,6 @@
 
 # autoGame
-    package gameClien
+    package gameClient
  
   This class represents the automatic phase of the Maze of Waze. 
  
