@@ -6,6 +6,14 @@ The main goal of this assignment is to develop a logic structure and algorithms 
 
 This game is shown visually by a graph which updates itself while the game is running by usage of a verity of algorithms with the assistance of the Std Draw Library.
 
+In addition of developing this game another goal of this project is to reach at least the result in the following table.
+
+The main emphasis is not to go through the number of moves to reach at least the given result.
+
+Through access to a data server, we added to our graphical interface that we developed our results in relation to other project participants.
+More information that can be obtained through the GUI class we have created is information about how many games we have played so far, our current stage and for each stage our best result.
+For each of the steps described in the table, we show our relative position.
+
 Libraries
 * java-json.jar
 * GameServer_v0.27.jar
