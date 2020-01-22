@@ -58,7 +58,27 @@
 	 
 **public void Play_Automaticly(String S)** - This method receives a string initiates an object from the type of manuelGame and activates it
 
+**public void Init_Scores()** – this method makes a table of all the data for a selected id. 
+
+  The data which is shown is;
+
+   game cases
+
+   levels
+
+   best result for each case
+
+   amount of moves
+
+   moves allowed
+
+   score to reach
+
+  Rank
 	
+**private static int whichStage(int index)** - By a given a case number this method helps us translate the case number to its level number which represents the given case number and returns it.
+	
+
 	
 
 
