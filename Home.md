@@ -33,3 +33,6 @@ Libraries
 
 ## KML file export 
 ![alt text](https://github.com/VadimKachevski/OOP_Ex3/blob/master/images/GE.JPG)
+
+## Our scores compared with the database
+![alt text](https://github.com/VadimKachevski/OOP_Ex3/blob/master/images/scores.jpg)
